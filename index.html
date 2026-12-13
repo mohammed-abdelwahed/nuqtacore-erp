@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NuqtaCore ERP | نقطة كور — Digital Nuqta</title>
+<meta name="description" content="نظام تشغيل متكامل يربط المنتجات والمشتريات والمخزون والمبيعات والتحصيل والتقارير في دورة واحدة، بدل تشتيت العمل بين برامج وملفات منفصلة.">
+<link rel="canonical" href="https://mohammed-abdelwahed.github.io/nuqtacore-erp/">
+<meta property="og:type" content="website"><meta property="og:title" content="NuqtaCore ERP | نقطة كور">
+<meta property="og:description" content="نواة تشغيل شركتك — من الشراء إلى التحصيل"><meta property="og:url" content="https://mohammed-abdelwahed.github.io/nuqtacore-erp/">
+<meta property="og:image" content="https://mohammed-abdelwahed.github.io/nuqtacore-erp/assets/og.svg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.svg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NuqtaCore ERP | نقطة كور", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "نظام تشغيل متكامل يربط المنتجات والمشتريات والمخزون والمبيعات والتحصيل والتقارير في دورة واحدة، بدل تشتيت العمل بين برامج وملفات منفصلة.", "url": "https://mohammed-abdelwahed.github.io/nuqtacore-erp/", "publisher": {"@type": "Organization", "name": "Digital Nuqta"}}</script>
+<style>
+:root{--green:#4EAD4C;--orange:#E96725;--ink:#17301f;--muted:#5b6b60;--bg:#f7f5ee;--card:#fff;--line:#e3e0d2;--dark:#12351f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(247,245,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}.nav img{height:42px;width:auto}
+.nav nav{display:flex;gap:18px;font-size:15px}.nav a{text-decoration:none}.cta{background:var(--orange);color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:700}
+.hero{padding:64px 0 44px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.eyebrow{color:var(--orange);font-weight:800;letter-spacing:.02em}h1{font-size:clamp(34px,5.4vw,58px);line-height:1.2;margin:8px 0}
+.tagline{font-size:clamp(19px,2.6vw,25px);color:var(--dark);font-weight:700}.lead{color:var(--muted);font-size:18px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;text-decoration:none;padding:12px 24px;border-radius:12px;font-weight:800}
+.btn.primary{background:var(--green);color:#fff}.btn.ghost{border:1.5px solid var(--dark)}
+.audience{margin-top:18px;font-size:15px;color:var(--muted)}
+.mock{background:var(--dark);border-radius:22px;padding:22px;color:#eef6ee;box-shadow:0 24px 50px rgba(18,53,31,.22)}
+.mock .bar{display:flex;gap:7px;margin-bottom:18px}.mock .bar i{width:11px;height:11px;border-radius:50%;background:#ffffff55;display:block}
+.mock h3{margin:0 0 4px;font-size:19px}.mock small{color:#bcd6bf}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.kpi{background:#ffffff14;border:1px solid #ffffff22;border-radius:14px;padding:12px;font-size:13px}.kpi b{display:block;font-size:16px;color:#fff}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:10px 2px;border-top:1px solid #ffffff1f;font-size:14px}
+.pill{background:var(--orange);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700}
+section{padding:42px 0}h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 8px}.sub{color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted)}
+.card .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e9f5e6;color:var(--dark);font-weight:900;margin-bottom:10px}
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:22px}
+.pain{background:#fff7f1;border:1px solid #f3ddcb;border-radius:14px;padding:16px;font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.step{background:var(--dark);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700}.arrow{color:var(--orange);font-weight:900}
+.price{background:linear-gradient(135deg,var(--dark),#1d5a30);color:#fff;border-radius:24px;padding:34px}
+.price p{color:#dcecdc}.price .big{font-size:clamp(22px,3.4vw,34px);font-weight:900;line-height:1.5}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{font-weight:800;cursor:pointer}details p{color:var(--muted);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer img{height:38px}.note{font-size:13px}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:40px}.nav nav a:not(.cta){display:none}}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a href="https://mohammed-abdelwahed.github.io/nuqtacore-erp/" aria-label="Digital Nuqta"><img src="assets/logo.svg" alt="Digital Nuqta"></a>
+<nav><a href="#modules">الوحدات</a><a href="#workflow">دورة العمل</a><a href="#pricing">البدء</a><a href="#faq">الأسئلة</a><a class="cta" href="https://github.com/mohammed-abdelwahed">اطلب عرضًا عمليًا</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><div>
+<div class="eyebrow">Digital Nuqta · NuqtaCore ERP</div>
+<h1>نقطة كور</h1><p class="tagline">نواة تشغيل شركتك — من الشراء إلى التحصيل</p><p class="lead">نظام تشغيل متكامل يربط المنتجات والمشتريات والمخزون والمبيعات والتحصيل والتقارير في دورة واحدة، بدل تشتيت العمل بين برامج وملفات منفصلة.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/mohammed-abdelwahed">اطلب عرضًا عمليًا</a><a class="btn ghost" href="#modules">استكشف الوحدات</a></div>
+<p class="audience">مصمم لـشركات التجارة والتوزيع والجملة وتجارة التجزئة متعددة الفروع في عُمان ومصر.</p></div>
+<div class="mock" aria-label="تصور توضيحي للوحة التحكم"><div class="bar"><i></i><i></i><i></i></div>
+<h3>لوحة تحكم نقطة كور</h3><small>تصور توضيحي للواجهة — العرض العملي يكون من النظام نفسه</small>
+<div class="kpis"><div class="kpi"><b>تشغيل</b>دورة واحدة مترابطة</div><div class="kpi"><b>صلاحيات</b>لكل دور وفريق</div><div class="kpi"><b>تقارير</b>من البيانات الفعلية</div></div>
+<div class="rows"><div><span>المنتجات والتصنيفات</span><span class="pill">مفعّل</span></div>
+<div><span>المشتريات والموردون</span><span class="pill">مفعّل</span></div>
+<div><span>المبيعات ونقطة البيع</span><span class="pill">مفعّل</span></div>
+<div><span>المخزون والمستودعات</span><span class="pill">مفعّل</span></div></div></div></div>
+
+<section><h2>المشكلة التي يحلها</h2><p class="sub">عندما تتوزع البيانات بين الدفاتر والملفات والرسائل، يضيع الوقت وتتأخر القرارات.</p><div class="pains"><div class="pain">مخزون لا يعكس الواقع بين الفروع والمستودعات</div>
+<div class="pain">مشتريات ومبيعات وتحصيل في ملفات منفصلة</div>
+<div class="pain">تقارير تصل بعد اتخاذ القرار لا قبله</div>
+<div class="pain">صعوبة متابعة المناديب والأسطول والصلاحيات</div></div></section>
+<section id="modules"><h2>الوحدات الأساسية</h2><p class="sub">كل وحدة تعمل على البيانات نفسها، فلا تُدخل المعلومة مرتين ولا تتعارض التقارير.</p><div class="grid"><article class="card"><span class="num">1</span><h3>المنتجات والتصنيفات</h3><p>ملف مركزي للمنتج يشمل SKU والباركود والسعر والتكلفة والخصائص، مع أسعار مرتبطة بفئات العملاء.</p></article>
+<article class="card"><span class="num">2</span><h3>المشتريات والموردون</h3><p>طلبات وفواتير شراء تنعكس عند اعتمادها على المخزون وحساب المورد وحركة السداد.</p></article>
+<article class="card"><span class="num">3</span><h3>المبيعات ونقطة البيع</h3><p>فواتير ومبيعات مرتبطة مباشرة بالمنتجات والمخزون والعملاء.</p></article>
+<article class="card"><span class="num">4</span><h3>المخزون والمستودعات</h3><p>متابعة الأصناف والحركات والأرصدة عبر المستودعات والفروع.</p></article>
+<article class="card"><span class="num">5</span><h3>العملاء والتحصيل</h3><p>ملفات عملاء وأرصدة ومتابعة للتحصيل ضمن دورة البيع نفسها.</p></article>
+<article class="card"><span class="num">6</span><h3>المالية والتقارير</h3><p>رؤية تشغيلية ومالية مبنية على الحركات الفعلية لا على تجميع يدوي متأخر.</p></article>
+<article class="card"><span class="num">7</span><h3>الموارد البشرية والصلاحيات</h3><p>مستخدمون وأدوار وصلاحيات تحدد ما يراه كل فريق وما يستطيع تنفيذه.</p></article>
+<article class="card"><span class="num">8</span><h3>الأسطول والبوابات</h3><p>إدارة الأسطول وبوابات متخصصة بحسب إعداد المنشأة وطبيعة تشغيلها.</p></article></div></section>
+<section id="workflow"><h2>دورة العمل</h2><p class="sub">من أول خطوة إلى التقرير النهائي في مسار واحد واضح.</p><div class="flow"><span class="step">طلب الشراء</span><span class="arrow" aria-hidden="true">←</span><span class="step">الاستلام والمخزون</span><span class="arrow" aria-hidden="true">←</span><span class="step">البيع والفوترة</span><span class="arrow" aria-hidden="true">←</span><span class="step">التحصيل</span><span class="arrow" aria-hidden="true">←</span><span class="step">التقارير والقرار</span></div></section>
+<section id="pricing"><div class="price"><div class="eyebrow">دفعة واحدة · ترخيص دائم</div><p class="big">مصر: 9,900 جنيه مرة واحدة · عُمان: 199 ريالًا مرة واحدة</p><p>عرض أول 5 عملاء مؤسسين: 7,900 جنيه أو 149 ريالًا. تشمل الترخيص الدائم والإعداد الأساسي والتدريب ودعم وتحديثات السنة الأولى. بعد السنة الأولى، الدعم والتحديثات اختيارية بنسبة 20% من سعر الشراء سنويًا. الضرائب والخدمات الخارجية والأجهزة والتطوير الخاص غير مشمولة.</p>
+<a class="btn primary" href="https://github.com/mohammed-abdelwahed">احجز عرضك العملي</a></div></section>
+<section id="faq"><h2>أسئلة شائعة</h2><details><summary>لمن يناسب NuqtaCore؟</summary><p>لشركات التجارة والتوزيع والجملة والتجزئة، خصوصًا من تدير أكثر من فرع أو مستودع وتحتاج دورة مترابطة من الشراء إلى التحصيل.</p></details>
+<details><summary>هل توجد باقات متعددة؟</summary><p>لا. السعر دفعة واحدة مقابل ترخيص دائم، دون اشتراك شهري أو سنوي إلزامي؛ والدعم والتحديثات بعد السنة الأولى اختيارية بنسبة 20% من سعر الشراء سنويًا.</p></details>
+<details><summary>كيف تبدأ؟</summary><p>بعرض عملي قصير يركز على دورة عمل شركتك ونقاط الألم الحالية، ثم تحديد نطاق التنفيذ والتدريب.</p></details></section>
+</main>
+<footer><div class="wrap"><img src="assets/logo.svg" alt="Digital Nuqta">
+<p>NuqtaCore ERP | نقطة كور — منتج من <b>Digital Nuqta | نقطة للحلول الرقمية</b> لخدمة منشآت عُمان ومصر.</p>
+<p class="note">هذه صفحة تعريفية بالمنتج فقط، ولا تتضمن الكود المصدري للنظام. جميع الحقوق محفوظة لشركة نقطة للحلول الرقمية.</p></div></footer>
+</body></html>
